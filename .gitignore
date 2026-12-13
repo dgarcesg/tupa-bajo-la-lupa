@@ -1,0 +1,33 @@
+# --- Secretos: NUNCA se suben ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Índices y modelos que se generan al correr la app ---
+chroma/
+chroma_db/
+.cache/
+modelos/
+
+# --- Sistema operativo / editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# --- Copia en Excel para la revisión (la fuente de verdad es el CSV) ---
+data/publicaciones/publicaciones_para_revisar.xlsx
+~$*.xlsx

@@ -1,0 +1,16 @@
+# Para que GitHub cuente solo el código del proyecto en la barra de lenguajes.
+
+# Textos descargados tal cual del Diario Oficial El Peruano y del SPIJ: son datos, no código.
+data/**/*.html linguist-vendored
+
+# Archivos que generan los scripts (índices, tablas y CSV de revisión): se colapsan en los diffs.
+data/normas/indice/** linguist-generated
+data/publicaciones/indice/** linguist-generated
+data/publicaciones/*.json linguist-generated
+data/publicaciones/*.csv linguist-generated
+scripts/*.csv linguist-generated
+
+# Binarios: sin diffs de texto ni conversión de saltos de línea.
+*.npy binary
+*.xlsx binary
+*.png binary
