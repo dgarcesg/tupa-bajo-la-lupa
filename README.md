@@ -2,7 +2,7 @@
 
 Una herramienta de uso público para que los emprendedores sepan si lo que les solicita su municipalidad para obtener su licencia de funcionamiento (i) se encuentra permitido por la ley y/o (ii) ha sido declarado barrera burocrática ilegal con efectos generales por el INDECOPI. 
 
-App: https://tupa-bajo-la-lupa.streamlit.app/ · Licencia: [MIT](LICENSE) · [English version](#english-version)
+App: [https://tupa-bajo-la-lupa-tool.streamlit.app/](https://tupa-bajo-la-lupa-tool.streamlit.app/) · Licencia: [MIT](LICENSE) · [English version](#english-version)
 
 
 ## 1. El problema
@@ -152,7 +152,7 @@ tests/               # pruebas
 
 A tool for public use that lets entrepreneurs know whether what their municipality asks of them to obtain an operating license is allowed by law, and whether INDECOPI has declared it an unlawful bureaucratic barrier with general effects.
 
-App: https://tupa-bajo-la-lupa.streamlit.app/ · License: [MIT](LICENSE)
+App: [https://tupa-bajo-la-lupa.streamlit.app/](https://tupa-bajo-la-lupa-tool.streamlit.app/) · License: [MIT](LICENSE)
 
 ## 1. The problem
 
