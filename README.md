@@ -33,9 +33,6 @@ Así, como resultado de cada consulta, el emprendedor recibe un semáforo por ca
 - 🟡 Ámbar: hay resoluciones de INDECOPI sobre otros distritos, o normas que podrían sustentar su ilegalidad. Se muestran con su base legal.
 - 🟢 Verde: la norma permite pedirlo.
 
-
-![El semáforo con la resolución de INDECOPI](docs/capturas/2_semaforo.png)
-
 ## 3. Salvaguardas
 
 - La decisión legal no la toma la IA. El rojo solo aparece cuando hay una resolución publicada, con efectos generales para ese distrito, vigente y que ya surte efecto.
@@ -116,7 +113,7 @@ python -m scripts.hallazgos
 
 | Fuente | Rango | Para qué |
 |---|---|---|
-| Normas exportadas del SPIJ (`data/normas/`): D.Leg. 1256 (con la Ley 32587), TUO de la Ley 27444 (DS 006-2026-JUS), TUO de la Ley Marco de Licencia de Funcionamiento (DS 163-2020-PCM), D.Leg. 1246, Ley 31866 | Vigentes al 10/11/2026 | Corpus del buscador: 468 fragmentos |
+| Normas exportadas del SPIJ (`data/normas/`): Decreto Legislativo No. 1256, Decreto Supremo No. 006-2026-JUS, Decreto Supremo No. 163-2020-PCM, Decreto Legislativo No. 1246, Ley No. 31866 | Vigentes al 10/11/2026 | Corpus del buscador: 468 fragmentos |
 | Scraper del Diario Oficial El Peruano (INDECOPI, municipalidades) | 01/01/2025 – 10/11/2026 | Semáforo rojo |
 | [Listado de INDECOPI de resoluciones con efectos generales](https://www.gob.pe/institucion/indecopi/informes-publicaciones/4292797-listado-de-resoluciones-con-efectos-generales_barreras-burocraticas) | 2017 – 06/11/2026 | Semáforo rojo (complementa al scraper) |
 
@@ -184,8 +181,6 @@ As a result of each query, the entrepreneur receives a traffic light for each re
 - 🔴 Red: INDECOPI declared that measure a bureaucratic barrier with general effects for their district, and the declaration is already in effect. The app shows INDECOPI's ruling and article 8 of Legislative Decree 1256.
 - 🟡 Amber: there are INDECOPI rulings on other districts, or laws that could support its unlawfulness. They are shown with their legal basis.
 - 🟢 Green: the law allows it to be required.
-
-![The traffic light with INDECOPI's ruling](docs/capturas/2_semaforo.png)
 
 ## 3. Safeguards
 
@@ -266,7 +261,7 @@ python -m scripts.hallazgos
 
 | Source | Period | Purpose |
 |---|---|---|
-| Laws exported from SPIJ, Peru's official legal information system (`data/normas/`): Legislative Decree 1256 (with Law 32587), Single Ordered Text (TUO) of Law 27444 (Supreme Decree 006-2026-JUS), TUO of the Framework Law on Operating Licenses (Supreme Decree 163-2020-PCM), Legislative Decree 1246, Law 31866 | In force as of Nov 10, 2026 | Search corpus: 468 fragments |
+| Laws exported from SPIJ, Peru's official legal information system (`data/normas/`): Legislative Decree No. 1256, Supreme Decree No. 006-2026-JUS, Supreme Decree No. 163-2020-PCM, Legislative Decree No. 1246, Law No. 31866 | In force as of Nov 10, 2026 | Search corpus: 468 fragments |
 | Scraper of the Diario Oficial El Peruano (INDECOPI, municipalities) | Jan 1, 2025 – Nov 10, 2026 | Red light |
 | [INDECOPI's list of rulings with general effects](https://www.gob.pe/institucion/indecopi/informes-publicaciones/4292797-listado-de-resoluciones-con-efectos-generales_barreras-burocraticas) | 2017 – Nov 6, 2026 | Red light (complements the scraper) |
 
